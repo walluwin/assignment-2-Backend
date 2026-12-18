@@ -1,9 +1,14 @@
 const express = require('express');
 const app = express();
+const profileRoutes = require('./routes/profileRoutes');
 
 //middleware
 app.use(express.json());
 
+//profile routes
+app.use('/api/profiles', profileRoutes);
+
+//home routes
 app.get('/', (req, res) => {
     res.send("Personal portfolio management system API");
 });
