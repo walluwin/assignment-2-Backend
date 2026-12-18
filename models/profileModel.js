@@ -20,7 +20,7 @@ const createProfile = (data) => {
         professionalTitle: data.professionalTitle,
         biography: data.biography
     };
-    profiles = profiles.push(newProfile);
+    profiles.push(newProfile);
     return newProfile;
 }
 
@@ -36,8 +36,8 @@ const updateProfile = (id, data) => {
 
 //delete
 const deleteProfile = (id) => {
-    const index = profile.findIndex(
-        profile => profileId === Number(id)
+    const index = profiles.findIndex(
+        profile => profile.id === Number(id)
     );
     if (index === -1) {
         return null;
